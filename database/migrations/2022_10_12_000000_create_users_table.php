@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
-            $table->uuid()->primary();
+            $table->uuid('id')->primary();
             $table->string('name');
             $table->string('username', 191)->unique()->index();
             $table->string('email', 191)->unique();
@@ -23,6 +23,12 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->boolean('is_active')->default(true);
+            $table->foreignId('country_id')->nullable()->constrained('countries')->onDelete('cascade');
+            $table->foreignId('state_id')->nullable()->constrained('states')->onDelete('cascade');
+            $table->foreignId('city_id')->nullable()->constrained('cities')->onDelete('cascade');
+            $table->string('address')->nullable();
+            $table->string('zip_code', 191)->nullable();
+            $table->foreignId('timezone_id')->nullable()->constrained('timezones')->onDelete('cascade');
             $table->rememberToken();
             $table->timestamps();
         });
