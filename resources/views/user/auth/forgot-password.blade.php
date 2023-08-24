@@ -1,5 +1,8 @@
 @extends('partials.app')
-@include('layouts.breadcrumb', ['title' => 'Forgot Password'])
+@section('title', 'Forgot Password')
+@section('content')
+
+@include('layouts.breadcrumb', ['pageTitle' => 'Forgot Password'])
 
 <div class="login-section pt-120 pb-120">
     <div class="container">
