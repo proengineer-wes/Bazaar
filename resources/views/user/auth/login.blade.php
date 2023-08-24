@@ -5,8 +5,6 @@
 @include('layouts.breadcrumb', ['title' => 'Login'])
 
 <div class="login-section pt-120 pb-120">
-    <img alt="imges" src="assets/images/bg/section-bg.png" class="img-fluid section-bg-top">
-    <img alt="imges" src="assets/images/bg/section-bg.png" class="img-fluid section-bg-bottom">
     <div class="container">
         <div class="row d-flex justify-content-center g-4">
             <div class="col-xl-6 col-lg-8 col-md-10">
@@ -44,7 +42,7 @@
                         <button class="account-btn">Log in</button>
                     </form>
                     <div class="form-poicy-area">
-                        <p>By clicking the "signup" button, you create a Cobiro account, and you agree to Cobiro's <a
+                        <p>By clicking the "signup" button, you create a Bazaar account, and you agree to Bazaar's <a
                                 href="#">Terms &amp; Conditions</a> &amp; <a href="#">Privacy Policy.</a></p>
                     </div>
                 </div>
