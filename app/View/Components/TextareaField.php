@@ -12,6 +12,7 @@ class TextareaField extends Component
      * Create a new component instance.
      */
     public function __construct(
+        public bool $admin,
         public string $name,
         public string $label = '',
         public string $placeholder = '',
