@@ -111,7 +111,7 @@
                                             @else
                                             <div class="text-center p-4">
                                                 <img src="{{ asset('assets/images/icons/man.svg') }}" class="w-25" alt="empty">
-                                                <h4 class="mt-3">No Ads Found</h4>
+                                                <h4 class="mt-3">No Bids Found</h4>
                                             </div>
                                             @endif
                                         </div>
