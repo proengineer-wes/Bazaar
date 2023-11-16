@@ -34,7 +34,7 @@ class FilterAdminPayoutMethodRequest extends FormRequest
             'date_from' => ['nullable', 'date'],
             'date_to' => ['nullable', 'date'],
             'bank_code' => ['nullable', 'string', 'in:'.$this->bankCodeService->listAllBanksCode()],
-            'user_id' => 'nullable,exists:users,id',
+            'user_id' => ['nullable', 'exists:users,id'],
         ];
     }
 }

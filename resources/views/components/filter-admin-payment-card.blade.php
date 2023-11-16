@@ -11,9 +11,8 @@
             <div class="col-md-12">
                 <label>Price Range</label>
                 <select name="price_range" class="form-control form-select select2" data-bs-placeholder="Select Price Range">
-                    <option value="">All price range</option>
                     @foreach ($priceRanges as $priceRange)
-                    <option value="{{ $priceRange }}" @selected($priceRange == request()->price_range)>{{ $priceRange->label() }} </option>
+                    <option value="{{ $priceRange }}" @selected($priceRange->value == request()->price_range)>{{ $priceRange->label() }} </option>
                     @endforeach
                 </select>
                 <span class="text-danger">{{ $errors->first('price_range') }}</span>
@@ -27,7 +26,7 @@
                 <select name="gateway" class="form-control form-select select2" data-bs-placeholder="Select Gateway">
                     <option value="">All</option>
                     @foreach ($gateways as $gateway)
-                    <option value="{{ $gateway }}" @selected($gateway == request()->gateway)>{{ $gateway->label() }} </option>
+                    <option value="{{ $gateway }}" @selected($gateway->value == request()->gateway)>{{ $gateway->label() }} </option>
                     @endforeach
                 </select>
                 <span class="text-danger">{{ $errors->first('gateway') }}</span>
