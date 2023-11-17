@@ -78,10 +78,10 @@
                                                                                 </div>
                                                                             </td>
                                                                             <td>
-                                                                                <span class="mt-sm-2 d-block"> {{ $payoutMethod->account_name }} </span></td>
+                                                                                <span class="mt-sm-2 d-block"> {{ $payoutMethod->account_name }} </span>
                                                                             </td>
                                                                             <td>
-                                                                                <span class="mt-sm-2 d-block"> {{ mask_chars($payoutMethod->account_number, 0,4) }} </span></td>
+                                                                                <span class="mt-sm-2 d-block"> {{ mask_chars($payoutMethod->account_number, 0,4) }} </span>
                                                                             </td>
                                                                             <td>
                                                                                 <div class="mt-sm-1 d-block">
