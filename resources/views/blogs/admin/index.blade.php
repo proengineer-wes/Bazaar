@@ -141,7 +141,7 @@
             @csrf
             <div class="modal-header">
                 <h6 class="modal-title">Delete Post - <span id="delete-title"></span></h6>
-                <button class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true">×</span>
                 </button>
             </div>
