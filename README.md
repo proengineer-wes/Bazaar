@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="/docs/images//bazaar-logo.png" alt="logo" width="200"  height="auto" />
+  <img src="/docs/images//Bazaar-logo.png" alt="logo" width="200"  height="auto" />
   <br/>
   <h3><b>Bazaar Auction Marketplace</b></h3>
     <p>
         <b>📢 The Open Source Ad Auction Marketplace</b>
     </p>
     <p>
-        <a href="https://github.com/hendurhance/bazaar/issues/new?assignees=&labels=&template=bug_report.md&title=">Report Bug</a>
+        <a href="https://github.com/proengineer-wes/Bazaar/issues/new?assignees=&labels=&template=bug_report.md&title=">Report Bug</a>
         ·
-        <a href="https://github.com/hendurhance/bazaar/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
+        <a href="https://github.com/proengineer-wes/Bazaar/issues/new?assignees=&labels=&template=feature_request.md&title=">Request Feature</a>
     </p>
 </div>
 
@@ -22,7 +22,7 @@
 # 📗 Table of Contents <a name="table-of-contents"></a>
 
 - [📗 Table of Contents](#table-of-contents)
-- [📖 About Bazaar](#about-bazaar)
+- [📖 About Bazaar](#about-Bazaar)
   - [🛠 Built With](#built-with)
     - [Tech Stack](#tech-stack)
     - [Key Features](#key-features)
@@ -47,7 +47,7 @@
 <img alt="The Open Source Ad Auction Marketplace" src="/docs/images/header.png" width="100%" height="auto" />
 </div>
 
-# 📖 About Bazaar <a name="about-bazaar"></a>
+# 📖 About Bazaar <a name="about-Bazaar"></a>
 > Bazaar is an auction marketplace where users can buy and sell items. Users can create an account, list items for sale, bid on items, and view their own items and bids.
 
 ## 🛠 Built With <a name="built-with"></a>
@@ -85,13 +85,6 @@ Bazaar is a full-stack web application that allows users to:
 
 If you want to see a detailed list of features, and screenshots with key highlights, and live demo check out the [features](/docs/FEATURES.md) page.
 
-## 🚀 Live Demo <a name="live-demo"></a>
-> You can watch a live demo of the application below.
-
-https://github.com/hendurhance/bazaar/assets/50846992/3191f5a3-8048-4ded-8f41-f5a1197a349e
-
-<p align="right">(<a href="#table-of-contents">back to top</a>)</p>
-
 # 💻 Getting Started <a name = "getting-started"></a>
 ## Prerequisites <a name="prerequisites"></a>
 > You need to have the following installed on your machine to run the application locally.
@@ -110,11 +103,11 @@ https://github.com/hendurhance/bazaar/assets/50846992/3191f5a3-8048-4ded-8f41-f5
 
 - **Step 1:** To get started, you need to clone the repository to your local machine. You can do this by running the command below in your terminal.
     ```bash
-    git clone https://github.com/hendurhance/bazaar.git
+    git clone https://github.com/proengineer-wes/Bazaar.git
     ```
 - **Step 2:** Navigate to the root directory using the command below.
     ```bash
-    cd bazaar
+    cd Bazaar
     ```
 - **Step 3:** Install the dependencies using the bash script below. Make sure you give the script execution permission by running `chmod +x ./scripts/*.sh` before running the script.
     ```bash
@@ -162,11 +155,11 @@ https://github.com/hendurhance/bazaar/assets/50846992/3191f5a3-8048-4ded-8f41-f5
 
 - **Step 1:** To get started, you need to clone the repository to your local machine. You can do this by running the command below in your terminal.
     ```bash
-    git clone https://github.com/hendurhance/bazaar.git
+    git clone https://github.com/proengineer-wes/Bazaar.git
     ```
 - **Step 2:** Navigate to the root directory using the command below.
     ```bash
-    cd bazaar
+    cd Bazaar
     ```
 - **Step 3:** Create a `.env` file in the root directory of the project. You can do this by copying the `.env.docker` file and renaming it to `.env`.
     ```bash
@@ -178,7 +171,7 @@ https://github.com/hendurhance/bazaar/assets/50846992/3191f5a3-8048-4ded-8f41-f5
     ```
 - **Step 5:** Open bash in the container using the command below.
     ```bash
-    docker exec -it bazaar-app-1 bash
+    docker exec -it Bazaar-app-1 bash
     ```
 - **Step 6:** Make sure you are in the root directory of the project in the container. You can do this by running the command below.
     ```bash
@@ -197,16 +190,12 @@ https://github.com/hendurhance/bazaar/assets/50846992/3191f5a3-8048-4ded-8f41-f5
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
-### 📦 Usage <a name="usage"></a>
-> You can watch a video on how to use the application below.
-
-[![Watch the video](/docs/images/video-bg.png)](https://vimeo.com/894921005?share=copy)
 
 There are a few accounts you can use to test the application after proper installation. You can find the credentials below.
 | Name | Email | Password | Role |
 | --- | --- | --- | --- |
-| Bazaar Admin | admin@bazaar.com | password | Admin |
-| Bazaar User | user@bazaar.com | password | User |
+| Bazaar Admin | admin@Bazaar.com | password | Admin |
+| Bazaar User | user@Bazaar.com | password | User |
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
@@ -772,7 +761,7 @@ graph TD
 ├── docker-compose.yml
 ├── docs
 │   └── images
-│       ├── bazaar-logo.png
+│       ├── Bazaar-logo.png
 │       └── header.png
 ├── package.json
 ├── phpunit.xml
@@ -1001,7 +990,7 @@ graph TD
 - [ ] Process and manage payouts with bank transfer by Admin
 - [ ] Admin can manage tags and categories
 
-See the [open issues](https://github.com/hendurhance/bazaar/issues) for a list of proposed features (and known issues).
+See the [open issues](https://github.com/proengineer-wes/Bazaar/issues) for a list of proposed features (and known issues).
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
@@ -1022,7 +1011,7 @@ Don't forget to give the project a star! Thanks again!
 
 
 # 👥 Authors <a name="authors"></a>
-- Endurance - [Github](https://github.com/hendurhance) - [Twitter](https://twitter.com/hendurhance) - [LinkedIn](https://www.linkedin.com/in/hendurhance/)
+- Endurance - [Github](https://github.com/proengineer-wes) - [Twitter](https://twitter.com/proengineer-wes) - [LinkedIn](https://www.linkedin.com/in/wesley-p-b39309351//)
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
@@ -1040,7 +1029,7 @@ Don't forget to give the project a star! Thanks again!
 Distributed under the GNU AFFERO GENERAL PUBLIC LICENSE. See [LICENSE](/LICENSE) for more information.
 
 # ⭐️ Support <a name="support"></a>
-If you like this project, You can support me with starring ⭐ this repository. You can also [buy me a coffee](https://www.buymeacoffee.com/hendurhance) ☕️ or become a sponsor using the links below ➡️ [github sponsors](https://www.github.com/sponsors/hendurhance). Thanks a bunch for your support!
+If you like this project, You can support me with starring ⭐ this repository. You can also [buy me a coffee](https://www.buymeacoffee.com/proengineer-wes) ☕️ or become a sponsor using the links below ➡️ [github sponsors](https://www.github.com/sponsors/proengineer-wes). Thanks a bunch for your support!
 
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
